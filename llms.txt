@@ -1,0 +1,14 @@
+# vat-mtd
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [vat-mtd](https://docs.rs/vat-mtd): v?, 
+
+## Docs
+
+- [vat-mtd site](https://vat-mtd.wyattau.com/)
+- [Source](https://github.com/WyattAu/vat-mtd)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)

@@ -1,10 +1,10 @@
 # vat-mtd
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> HMRC Making Tax Digital VAT bridge — the typed submit/obligations contract, fraud-prevention headers, and the mapping from vat-return boxes. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [vat-mtd](https://docs.rs/vat-mtd): v?, 
+- [vat-mtd](https://docs.rs/vat-mtd): v0.1.7, HMRC Making Tax Digital VAT bridge — the typed submit/obligations contract, fraud-prevention headers, and the mapping from vat-return boxes
 
 ## Docs
 

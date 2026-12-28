@@ -1,0 +1,9 @@
+# vat-mtd
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [Cargo.toml](Cargo.toml)
+- [PATTERN_ADOPTION.md](PATTERN_ADOPTION.md)
+- [README.md](README.md)
+- [lib.rs](src/lib.rs)
+- [tests](tests/)

@@ -5,6 +5,12 @@ Changelog](https://keepachangelog.com/); versions follow [semver](https://semver
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-29
+
+### Changed
+
+- Tracks `vat-return 0.1.13` (money-family pin train; unblocks estate-integration PR #6). No behavioural change.
+
 ## [0.1.6] - 2026-10-29
 
 ### Changed
